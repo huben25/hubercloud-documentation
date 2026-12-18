@@ -70,7 +70,7 @@ export const articles: Record<string, DocArticle> = {
     content: `
 # Introduction
 
-Welcome to the HuberCloud documentation! HuberCloud is a personal project to migrate all personal Cloud services/subscriptions to a free and open source locally hosted "Cloud" service
+Welcome to the HuberCloud documentation! HuberCloud is a personal project to migrate all personal Cloud services/subscriptions to a free and open source locally hosted "Cloud" service. (I.E. iCloud, Netflix, YNAB, Spotify)
 
 ## What is Acme API?
 
