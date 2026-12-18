@@ -65,12 +65,12 @@ export const articles: Record<string, DocArticle> = {
     description: "Learn what Acme API is and how it can help you build amazing products.",
     category: "Getting Started",
     categorySlug: "getting-started",
-    lastUpdated: "2026-01-06",
+    lastUpdated: "2026-12-18",
     readingTime: 3,
     content: `
 # Introduction
 
-Welcome to the Acme API documentation! Acme API is a powerful, developer-friendly platform that helps you build amazing products faster.
+Welcome to the HuberCloud documentation! HuberCloud is a personal project to migrate all personal Cloud services/subscriptions to a free and open source locally hosted "Cloud" service
 
 ## What is Acme API?
 
