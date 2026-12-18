@@ -72,14 +72,14 @@ export const articles: Record<string, DocArticle> = {
 
 Welcome to the HuberCloud documentation! HuberCloud is a personal project to migrate all personal Cloud services/subscriptions to a free and open source locally hosted "Cloud" service. (I.E. iCloud, Netflix, YNAB, Spotify)
 
-## What is Acme API?
+## What is HuberCloud?
 
-Acme API provides a comprehensive set of tools and endpoints that enable you to:
+HuberCloud is locally hosted instances of open source replacements for Cloud or subscription based services:
 
-- **Manage Users**: Create, update, and authenticate users with ease
-- **Handle Products**: Full CRUD operations for your product catalog
-- **Process Payments**: Secure payment processing with multiple providers
-- **Send Notifications**: Email, SMS, and push notifications
+- **Jellyfin**: Self-hosted media app to stream Movies, Tv Shows, Music, Audiobooks, etc.
+- **immich**: Self-hosted photo and video app to access over the network, has shared album function.
+- **Azuracast**: Set it and forget it self-hosted radio software to broadcast internet radio
+- **Linkwarden**: Self-hosted bookmark manager to organize links, etc.
 
 ## Why Choose Acme API?
 
