@@ -43,24 +43,24 @@ export default function HomePage() {
           <Zap className="h-4 w-4" /> v2.0 Now Available
         </div>
         <h1 className="text-4xl lg:text-5xl font-bold mb-6 bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text">
-          Documentation That<br />Developers Love
+          Documentation for <br />the HuberCloud
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-          Beautiful, fast, and easy to navigate. Everything your users need to succeed with your product.
+          This is a work in progress site for documentation on how to access all self-hosted services available for the Huber Family and Friends.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button size="lg" asChild>
             <Link to="/docs/introduction">Get Started <ArrowRight className="ml-2 h-4 w-4" /></Link>
           </Button>
           <Button size="lg" variant="outline" asChild>
-            <Link to="/docs/users">View API Reference</Link>
+            <Link to="/docs/users">View FAQs</Link>
           </Button>
         </div>
       </section>
 
       {/* Quick Start */}
       <section className="py-12 lg:py-16">
-        <h2 className="text-2xl font-bold mb-8">Get Started in Minutes</h2>
+        <h2 className="text-2xl font-bold mb-8">Access the HuberCloud in Minutes</h2>
         <div className="grid lg:grid-cols-2 gap-8">
           <div className="space-y-6">
             <div className="flex gap-4">
