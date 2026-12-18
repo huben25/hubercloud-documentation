@@ -66,8 +66,8 @@ export default function HomePage() {
             <div className="flex gap-4">
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-bold">1</div>
               <div>
-                <h3 className="font-semibold mb-1">Install the SDK</h3>
-                <p className="text-muted-foreground text-sm">npm install @acme/api-sdk</p>
+                <h3 className="font-semibold mb-1">Install Tailscale</h3>
+                <p className="text-muted-foreground text-sm">Go the the App Store and download Tailscale on the device you want to access the cloud.</p>
               </div>
             </div>
             <div className="flex gap-4">
