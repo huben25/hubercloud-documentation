@@ -46,7 +46,7 @@ export default function HomePage() {
           Documentation for <br />the HuberCloud
         </h1>
         <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-8">
-          This is a work in progress site for documentation on how to access all self-hosted services available for the Huber Family and Friends.
+          This is a work in progress site for documentation on how to access all self-hosted services available for Huber Family and Friends. Or how to set up these services for yourself.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <Button size="lg" asChild>
