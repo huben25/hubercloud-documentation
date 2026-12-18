@@ -14,7 +14,7 @@ const features = [
 ];
 
 const popularTopics = [
-  { title: 'Authentication Guide', slug: 'authentication', description: 'Learn how to authenticate your API requests' },
+  { title: 'Tailscale Setup Guide', slug: 'authentication', description: 'Learn how to authenticate your API requests' },
   { title: 'API Reference', slug: 'users', description: 'Complete reference for all API endpoints' },
   { title: 'Error Handling', slug: 'error-handling', description: 'Handle errors gracefully in your app' },
   { title: 'Quick Start', slug: 'quick-start', description: 'Get up and running in under 5 minutes' },
