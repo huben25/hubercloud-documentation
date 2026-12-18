@@ -80,6 +80,9 @@ HuberCloud is locally hosted instances of open source replacements for Cloud or 
 - **immich**: Self-hosted photo and video app to access over the network, has shared album function.
 - **Azuracast**: Set it and forget it self-hosted radio software to broadcast internet radio
 - **Linkwarden**: Self-hosted bookmark manager to organize links, etc.
+- **Actual Budget**: Self-hosted budgeting app to track spending and plan your money.
+- **Nextcloud**: Self-hosted file storage to sync and share files, calendars and contacts.
+- **Vaultwarden**: Self-hosted password manager to store and share logins securely.
 
 ## Why Choose Acme API?
 
