@@ -73,15 +73,15 @@ export default function HomePage() {
             <div className="flex gap-4">
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-bold">2</div>
               <div>
-                <h3 className="font-semibold mb-1">Initialize your client</h3>
-                <p className="text-muted-foreground text-sm">Configure with your API key</p>
+                <h3 className="font-semibold mb-1">Install Linkwarden</h3>
+                <p className="text-muted-foreground text-sm">Linkwarden contains all links to access services on the HuberCloud.</p>
               </div>
             </div>
             <div className="flex gap-4">
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground text-sm font-bold">3</div>
               <div>
-                <h3 className="font-semibold mb-1">Make your first API call</h3>
-                <p className="text-muted-foreground text-sm">Create users, products, and more</p>
+                <h3 className="font-semibold mb-1">Access the Cloud</h3>
+                <p className="text-muted-foreground text-sm">Access HuberCloud services directly through Linkwarden or install the client apps for respective service.</p>
               </div>
             </div>
           </div>
